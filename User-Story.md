@@ -1,5 +1,3 @@
-# User Story
-
 As a starting point, we have listed out some key user stories and picked out 3 "epic" user stories that we want to focus on as the most important features for a functional prototype.
 
 ## 3 epic (most important) user stories
