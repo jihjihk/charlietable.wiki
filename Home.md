@@ -7,7 +7,7 @@ With this app, we want to make networking enjoyable. By simplifying the decision
 We listed out key user stories [here](https://github.com/jihjihk/charlietable/wiki/User-Story). We will use these as important features we will prioritize and build in our initial prototyping stage.
 
 ## Use Case
-### Version 0.5 Idea stage
+### Version 0.5
 1. User creates a profile and specifies location and interests
 2. User sees multiple options for dinner parties with:
     * location; close proximity
@@ -17,7 +17,7 @@ We listed out key user stories [here](https://github.com/jihjihk/charlietable/wi
     * number of RSVPs to date
 3. User can select a dinner party, RSVP, and pay
 4. When at least 4 people confirm, everyone will receive confirmation, calendar invite, and other information to meet offline
-5. Users meet and have fun!!
+5. Users meet and have fun!
 
 ## Framework
 We plan to use React Native to build native iOS and Android apps.
