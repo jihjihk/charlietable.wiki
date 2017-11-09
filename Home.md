@@ -7,7 +7,7 @@ With this app, we want to make networking enjoyable. By simplifying the decision
 We listed out key user stories [here](https://github.com/jihjihk/charlietable/wiki/User-Story). We will use these as important features we will prioritize and build in our initial prototyping stage.
 
 ## Use Case
-### Version 0.5
+### * Version 0.5
 1. User creates a profile and specifies location and interests
 2. User sees multiple options for dinner parties with:
     * location; close proximity
