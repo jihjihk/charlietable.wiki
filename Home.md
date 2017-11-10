@@ -21,4 +21,3 @@ We listed out key user stories [here](https://github.com/jihjihk/charlietable/wi
 
 ## Framework
 We plan to use React Native to build native iOS and Android apps.
-
