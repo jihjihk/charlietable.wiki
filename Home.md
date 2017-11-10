@@ -8,14 +8,14 @@ We listed out key user stories [here](https://github.com/jihjihk/charlietable/wi
 
 ## Use Case
 ### * Version 0.5
-1. User creates a profile and specifies location and interests
+1. User creates a profile and specifies location and interests in order to receive matching
 2. User sees multiple options for dinner parties with:
     * location; close proximity
     * main topic of conversation/interest
     * time
     * price
     * number of RSVPs to date
-3. User can select a dinner party, RSVP, and pay
+3. User can select a dinner party, RSVP, and pay using the app
 4. When at least 4 people confirm, everyone will receive confirmation, calendar invite, and other information to meet offline
 5. Users meet and have fun!
 
