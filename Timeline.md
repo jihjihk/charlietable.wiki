@@ -1,4 +1,4 @@
-# Deadline | Points
+Deadline | Points
 ---| ---
 16 Nov | 12
 22 Nov | 12
