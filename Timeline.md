@@ -9,4 +9,4 @@ Deadline | Points
 
 # 16 November
 For the first week we all got up to speed with React Native by taking a codeacademy course which can be found [here](https://www.codecademy.com/courses/react-101/). 
-This course covered JSX, createing React components, and component interaction. 
+This course covered JSX, creating React components, and component interaction.
